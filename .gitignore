@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pyo
+tracker_data.json
+tracker_uploads/
+.env
+*.egg-info/
+dist/
+build/
